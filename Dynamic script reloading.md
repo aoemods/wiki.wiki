@@ -1,5 +1,3 @@
-# Dynamic script reloading
-
 Here's a very simple version of a custom Import function which can dynamically load scar files from your mod directory.
 ```lua
 local absoluteDir = "C:/mymod/assets/scar/"
