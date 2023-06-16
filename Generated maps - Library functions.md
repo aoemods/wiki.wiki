@@ -1,20 +1,20 @@
-# Generated maps - Library functions
+## Function list
 
 Note: Not all functions are listed
 
 | Function | Location | Description |
 | -------- | -------- | ----------- |
-| [**CreateTeamMappingTable()**](#CreateTeamMappingTable) | library\map_setup.lua | You need this to use in conjunction with the placePlayerStarts functions. The Team Mapping Table is created from the info in the lobby. It is a table containing each team and which players make them up. Formatted as follows if you need to use it for something in your map: `teamMappingTable[teamIndex].players[playerIndex].playerID` |
-| [**GrowTerrainAreaToSizeWeighted**](#GrowTerrainAreaToSizeWeighted) | library\map_setup.lua | Useful for creating islands and land masses of a certain terrain type. |
-| [**PlacePlayerStartsRing()**](#PlacePlayerStartsRing) | library\map_setup.lua | This function places all players in a ring around the edge of the map, with a variable amount of the center of the map unavailable for spawn locations. |
-| [**PlacePlayerStartsDivided()**](#PlacePlayerStartsDivided) | library\map_setup.lua | This function places two teams of players in two horizontal or vertical bands. Useful for maps that have some sort of dividing geography down the center. |
-| [**SetCoarseGrid()**](#SetCoarseGrid) | library\map_setup.lua | Meters per square is set to 40 with the exception of the Micro sized map. Using this function, the minimum size of a map is 13x13 which equates to 33 meters per square for Micro size map, and 40 for all other sized maps. If you use function `SetCustomCoarseGrid()`, you can make a map with a lower grid size. |
-| [**SetCustomCoarseGrid()**](#SetCustomCoarseGrid) | library\map_setup.lua | Sets the map grid to be a custom dimension. NOTE: this will make all terrain features relatively smaller. Be careful using grids of too high a resolution. |
-| [**SetUpTeams()**](#SetUpTeams) | library\player_starts.lua | Not required for team setup or assignment. Map will still load without this function and team assignments will still work properly. Returns two tables that might be helpful for use, but not required: `teamTable`, `playersPerTeam` |
+| [**CreateTeamMappingTable()**](#createteammappingtable) | library\map_setup.lua | You need this to use in conjunction with the placePlayerStarts functions. The Team Mapping Table is created from the info in the lobby. It is a table containing each team and which players make them up. Formatted as follows if you need to use it for something in your map: `teamMappingTable[teamIndex].players[playerIndex].playerID` |
+| [**GrowTerrainAreaToSizeWeighted**](#growterrainareatosizeweighted) | library\map_setup.lua | Useful for creating islands and land masses of a certain terrain type. |
+| [**PlacePlayerStartsRing()**](#placeplayerstartsring) | library\map_setup.lua | This function places all players in a ring around the edge of the map, with a variable amount of the center of the map unavailable for spawn locations. |
+| [**PlacePlayerStartsDivided()**](#placeplayerstartsdivided) | library\map_setup.lua | This function places two teams of players in two horizontal or vertical bands. Useful for maps that have some sort of dividing geography down the center. |
+| [**SetCoarseGrid()**](#setcoarsegrid) | library\map_setup.lua | Meters per square is set to 40 with the exception of the Micro sized map. Using this function, the minimum size of a map is 13x13 which equates to 33 meters per square for Micro size map, and 40 for all other sized maps. If you use function `SetCustomCoarseGrid()`, you can make a map with a lower grid size. |
+| [**SetCustomCoarseGrid()**](#setcustomcoarsegrid) | library\map_setup.lua | Sets the map grid to be a custom dimension. NOTE: this will make all terrain features relatively smaller. Be careful using grids of too high a resolution. |
+| [**SetUpTeams()**](#setupteams) | library\player_starts.lua | Not required for team setup or assignment. Map will still load without this function and team assignments will still work properly. Returns two tables that might be helpful for use, but not required: `teamTable`, `playersPerTeam` |
 
 ---
 
-## <a name="CreateTeamMappingTable"></a> CreateTeamMappingTable()
+## <a name="createteammappingtable"></a> CreateTeamMappingTable()
 
 You need this to use in conjunction with the placePlayerStarts functions. The Team Mapping Table is created from the info in the lobby. It is a table containing each team and which players make them up. Formatted as follows if you need to use it for something in your map: teamMappingTable[teamIndex].players[playerIndex].playerID
 
@@ -29,7 +29,7 @@ teamMappingTable = CreateTeamMappingTable()
 
 ---
 
-## <a name="GrowTerrainAreaToSizeWeighted"></a> GrowTerrainAreaToSizeWeighted()
+## <a name="growterrainareatosizeweighted"></a> GrowTerrainAreaToSizeWeighted()
 
 Useful for creating islands and land masses of a certain terrain type.
 
@@ -59,7 +59,7 @@ GrowTerrainAreaToSizeWeighted(mapHalfSize, mapHalfSize, 20, { tt_none }, tt_plai
 
 ---
 
-## <a name="PlacePlayerStartsRing"></a> PlacePlayerStartsRing()
+## <a name="placeplayerstartsring"></a> PlacePlayerStartsRing()
 
 This function places all players in a ring around the edge of the map, with a variable amount of the center of the map unavailable for spawn locations.
 
@@ -113,7 +113,7 @@ terrainLayoutResult = PlacePlayerStartsRing(teamMappingTable, minTeamDistance, m
 
 ---
 
-## <a name="PlacePlayerStartsDivided"></a> PlacePlayerStartsDivided()
+## <a name="placeplayerstartsdivided"></a> PlacePlayerStartsDivided()
 
 This function places two teams of players in two horizontal or vertical bands. Useful for maps that have some sort of dividing geography down the center.
 
@@ -165,7 +165,7 @@ end
 
 ---
 
-## <a name="SetCoarseGrid"></a> SetCoarseGrid()
+## <a name="setcoarsegrid"></a> SetCoarseGrid()
 
 Meters per square is set to 40 with the exception of the Micro sized map. Using this function, the minimum size of a map is 13x13 which equates to 33 meters per square for Micro size map, and 40 for all other sized maps. If you use function SetCustomCoarseGrid(), you can make a map with a lower grid size.
 
@@ -189,7 +189,7 @@ gridHeight, gridWidth, gridSize = SetCoarseGrid()
 
 ---
 
-## <a name="SetCustomCoarseGrid"></a> SetCustomCoarseGrid()
+## <a name="setcustomcoarsegrid"></a> SetCustomCoarseGrid()
 
 Sets the map grid to be a custom dimension. NOTE: this will make all terrain features relatively smaller. Be careful using grids of too high a resolution.
 
@@ -212,7 +212,7 @@ gridHeight, gridWidth, gridSize = SetCustomCoarseGrid(40)
 
 ---
 
-## <a name="SetUpTeams"></a> SetUpTeams()
+## <a name="setupteams"></a> SetUpTeams()
 
 Not required for team setup or assignment. Map will still load without this function and team assignments will still work properly. Returns two tables that might be helpful for use, but not required: `teamTable`, `playersPerTeam`
 

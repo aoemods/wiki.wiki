@@ -1,5 +1,3 @@
-# Game events
-
 ```
 GE_AbilityComplete:
 

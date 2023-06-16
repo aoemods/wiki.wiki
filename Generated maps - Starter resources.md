@@ -1,5 +1,3 @@
-# Generated maps - Starter resources
-
 Before getting started with generated maps, these resources are highly recommended:
 
 - Official Introduction to Generated Maps: https://support.ageofempires.com/hc/en-us/sections/4409136290324-Generated-Maps

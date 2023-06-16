@@ -1,5 +1,3 @@
-# Command line parameters
-
 Most useful options for modding and debugging are `-dev`, `-enableRpc`, `-cheat` / `-nocheats`, `-allow_multiple_instances`, `-nomovies`.
 
 | Command   | Description |
