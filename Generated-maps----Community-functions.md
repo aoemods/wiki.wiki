@@ -7,3 +7,4 @@ Helpful map gen functions made by the community to set you on your way!
 - Draw box: https://gist.github.com/Drumsin/efe8e18c0933fdf374c88ba1964b67c4
 - Draw number of tiles in a ring that are positioned randomly: https://gist.github.com/Drumsin/ee39d17ba2379785f07f44136a430c3d
 - Quadratic Bezier Curve: https://gist.github.com/TypicalPanda97/7ffd0d24b4fa72c68b8c35ecadd3ce35
+- Draw Rectangle from start to end coordinate: https://gist.github.com/fryja/d99a64b0ef139bda7bb83ce38c40fc5b
