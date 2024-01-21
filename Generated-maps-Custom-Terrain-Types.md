@@ -15,6 +15,8 @@ An easy way to make use of terrain types and view the Lua `terrainLayoutResult` 
 1. Open your mod project in the Essence Editor, and if the attribute editor is not already open, navigate to **Attributes > Open Attributes** in the top menu.
 2. In the same top menu, navigate to **Attributes > map_gen > map_gen_terrain_type**.
 3. In the left pane under Tree View, explore the list of directories containing various existing terrain types. Your map directory, typically at the bottom, is where you will house your created terrains. Right-click on your project folder and choose **"New map_gen\map_gen_terrain_type"**.
+<img src="https://github.com/aoemods/wiki/assets/103842410/f087a333-0a0f-448b-90ac-55196ac35d4d" width="400">
+
 4. Give your terrain a name, usually prefixed with `tt_` for easy recognition. Click **"OK"**.
 
 **Note:** You also have the option to duplicate an existing terrain, rename it, and adjust parameters as needed by selecting the file and choosing **"Clone"**.
@@ -22,6 +24,8 @@ An easy way to make use of terrain types and view the Lua `terrainLayoutResult` 
 ### Setting Terrain Parameter Values:
 
 After selecting your newly created terrain type, you'll find a similar configuration in the right pane. While we won't cover all parameters in this tutorial, let's highlight the key ones you're likely to modify:
+
+<img src="https://github.com/aoemods/wiki/assets/103842410/b04c51f8-449d-4883-883f-cb4b5e4a5d82" width="640">
 
 * **debug_colour:** This represents the color of the terrain as it appears in the debugger.
 
