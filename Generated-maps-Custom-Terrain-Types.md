@@ -1,4 +1,4 @@
-In this quick tutorial, we'll cover how to create and use your own terrain types in your generated maps.
+While there is a wide array of available terrain types, this brief tutorial will guide you through the process of creating and using custom terrain types in your generated maps. Occasionally, your map may require a highly specific terrain type that is not included in the existing list.
 
 ## What are Terrain Types?
 
@@ -7,13 +7,18 @@ What are terrain types? [From the AoE4 Mod Workshop](https://support.ageofempire
 
 Not only are terrain types helpful for resource utilization, but it also provides greater control over elevation and geological features such as hills, shallow valleys, plains, swamps, and plateaus.
 
-An easy way to make use of terrain types and view the Lua `terrainLayoutResult` table is by visiting: https://aoe4.app/
+An easy way to make use of terrain types and view the Lua `terrainLayoutResult` table is by using the AoE4 Generated Map Debugger tool: https://aoe4.app/
 
 ## Getting Started
 
-1. With your mod project open in the Essence Editor, top menu navigate to Attributes > Open Attributes if the attribute editor is not already open.
-2. In the same top menu, navigate to Attributes > map_gen > map_gen_terrain_type
-3. 
+### Creating the terrain file:
+1. Open your mod project in the Essence Editor, and if the attribute editor is not already open, navigate to **Attributes > Open Attributes** in the top menu.
+2. In the same top menu, navigate to **Attributes > map_gen > map_gen_terrain_type**.
+3. In the left pane under Tree View, explore the list of directories containing various existing terrain types. Your map directory, typically at the bottom, is where you will house your created terrains. Right-click on your project folder and choose **"New map_gen\map_gen_terrain_type"**.
+4. Give your terrain a name, usually prefixed with `tt_` for easy recognition. Click **"OK"**.
+
+**Note:** You also have the option to duplicate an existing terrain, rename it, and adjust parameters as needed by selecting the file and choosing **"Clone"**.
+
 
 ### Full Example 
 ```
