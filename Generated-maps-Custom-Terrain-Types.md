@@ -19,8 +19,29 @@ An easy way to make use of terrain types and view the Lua `terrainLayoutResult` 
 
 **Note:** You also have the option to duplicate an existing terrain, rename it, and adjust parameters as needed by selecting the file and choosing **"Clone"**.
 
+### Setting Terrain Parameter Values:
 
-### Full Example 
+After selecting your newly created terrain type, you'll find a similar configuration in the right pane. While we won't cover all parameters in this tutorial, let's highlight the key ones you're likely to modify:
+
+* **debug_colour:** This represents the color of the terrain as it appears in the debugger.
+
+* **local_distributions:** This refers to a local distribution associated with this terrain. A practical example is a player's starting resources. You can create custom local distributions and link them to your terrain types. [For more details on distribution basics, refer to this guide](https://support.ageofempires.com/hc/en-us/articles/4865310033684-Generated-Map-Basics).
+
+* **min_cliff_height:** This parameter generates cliffs if neighboring terrains are lower by a specified amount. For smooth hills, you typically want to maintain the maximum value: 3.402823E+38.
+
+* **terrain_height_params:** These are parameters that finely tune the terrain's elevation and appearance.
+
+## Using Your Custom Terrain Type
+
+By directly calling our newly created terrain type in our map's script, the map system doesn't know where to find them and will most likely not work. We first have to tell script where to find our newly created terrains.
+
+### Locating your mods Archive ID
+
+
+
+
+
+## Full Example 
 ```
 --Custom Terrain Types
 --To locate your archive id. Once you build your mod:
