@@ -31,18 +31,51 @@ After selecting your newly created terrain type, you'll find a similar configura
 
 * **terrain_height_params:** These are parameters that finely tune the terrain's elevation and appearance.
 
-## Using Your Custom Terrain Type
 
-By directly calling our newly created terrain type in our map's script, the map system doesn't know where to find them and will most likely not work. We first have to tell script where to find our newly created terrains.
+## Using Your Custom Terrain Type in Your Map's Script
 
-### Locating your mods Archive ID
+When directly calling your newly created terrain type in your map's script, the map system doesn't know where to find it, leading to your terrain not functioning properly. To address this, we need to guide the script on locating our newly created terrains, and we achieve this by using our mod's Archive ID.
+
+1. Go to the Essence Editor's Asset Explorer and open _default.burnproj located in your mod directory.
+2. On the left sidebar, click "Packager Parameters."
+3. In the right pane, right-click and select "Properties."
+4. A modal window will open, showing a "Nice Name" field. This value is crucial for the `archiveNiceName` variable. You can select and copy this value.
+
+5. At the beginning of your map's Lua script, define `archiveNiceName` like this and replace its value with your located Archive ID:
+```lua
+archiveNiceName = "your_archive_id_goes_here"
+```
+
+6. Below, we will now define a table called customTerrains where we list all our newly created terrains in quotes, separated by commas:
+```lua
+customTerrains = {
+	"tt_my_first_terrain_type",
+	"tt_my_second_terrain_type",
+	"tt_named_anything_goes_here"
+}
+```
+
+7. Finally, the most crucial part. This loop creates variables for our custom terrains, allowing us to reference them without the archive ID and quotes:
+```lua
+for i in pairs(customTerrains) do
+    _G[customTerrains[i]] = archiveNiceName .. ':' .. customTerrains[i]
+end
+```
 
 
-
-
+Now we can assign squares with our new terrain type. This example covers half of the map with our new terrain.
+```lua
+for row = 1, gridSize do
+    for col = 1, gridSize do
+        if (row < math.ceil(gridSize / 2)) then
+            terrainLayoutResult[row][col].terrainType = tt_my_first_terrain_type
+        end
+    end
+end
+```
 
 ## Full Example 
-```
+```lua
 --Custom Terrain Types
 --To locate your archive id. Once you build your mod:
 
