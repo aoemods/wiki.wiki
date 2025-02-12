@@ -27,7 +27,7 @@ You may be worried that the player won't select the correct Tuning Pack to work 
 1. Locate Win Condition > Setup > TuningModGUID field and paste the copied GUID value.
 1. Save and Build Mod (F7), then test to see if the Tuning Pack switches when you select the Game Mode.
 
-<img width="1106" alt="tuningmod-guid" src="https://github.com/user-attachments/assets/18d51757-c305-4914-b138-060c392a3b71" />
+<img width="934" alt="Game Mode RDO - Linking to Tuning Pack" src="https://github.com/user-attachments/assets/a9c34336-fb52-48df-8edd-4752dbdf52f8" />
 
 ## Auto-Selecting the Tuning Pack and Game Mode with the Crafted Map
 
