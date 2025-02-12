@@ -22,9 +22,7 @@ This example will walk you through bundling a Game Mode with a Tuning Pack. Note
 
 You may be worried that the player won't select the correct Tuning Pack to work with your intended Game Mode. There is no need to specify this in your mod's description. We can have it done automatically.
 
-1. Open your attrib/[your tuning pack mod].xml file using Notepad or another IDE program. You will see something that looks like this:
-`	guid="352df66ef3c544e982c55273d7a41db6"`
-1. Copy the value from the guid attribute. Yours will be different from this example.
+1. With your mod open. Navigate to Edit > Copy Mod Guid.
 1. Open your Game Mode RDO file located at scar/winconditions/[your game mode].rdo in the Asset Explorer.
 1. Locate Win Condition > Setup > TuningModGUID field and paste the copied GUID value.
 1. Save and Build Mod (F7), then test to see if the Tuning Pack switches when you select the Game Mode.
@@ -35,11 +33,9 @@ You may be worried that the player won't select the correct Tuning Pack to work 
 
 You may be worried that the player won't select the correct Tuning Pack or Game Mode to work with your intended Crafted Map. There is no need to specify this in your mod's description. We can have it done automatically.
 
-1. Open your attrib/[your tuning pack mod].xml file using Notepad or another IDE program. You will see something that looks like this: 
-`guid="352df66ef3c544e982c55273d7a41db6"`
-1. Copy the value from the guid attribute. Yours will be different from this example.
+1. With your mod open. Navigate to Edit > Copy Mod Guid.
 1. Open your Crafted Map and click "Scenario" in the Scenario tree window.  
-1. In the Properties pane for the scenario you will see a list of options. Under Tuning Pack > Mod GUID is the value of the tuning pack we just copied in the first steps.
+1. In the Properties pane for the scenario you will see a list of options. Under Tuning Pack > Mod GUID is the value of the tuning pack we just copied in the first step.
 1. To change the auto-selected Game Mode, you can change the Win Condition field under Win Condition.
 
 <img width="403" alt="The Tuning Pack and Game Modes that will auto select when selecting your Crafted Map" src="https://github.com/user-attachments/assets/d880ffca-8bda-4e77-aa0d-abb6d97d2039" />
