@@ -32,5 +32,16 @@ You may be worried that the player won't select the correct Tuning Pack to work 
 
 <img width="1106" alt="tuningmod-guid" src="https://github.com/user-attachments/assets/18d51757-c305-4914-b138-060c392a3b71" />
 
+## Auto-Selecting the Tuning Pack and Game Mode with the Crafted Map
+
+1. Open your attrib/[your tuning pack mod].xml file using Notepad or another IDE program. You will see something that looks like this:
+`<mod guid="352df66ef3c544e982c55273d7a41db6" locdb_path="..\locdb\game_mode_example.locdb" override_instances="True"></mod>`
+1. Copy the value from the guid attribute. Yours will be different from this example.
+1. Open your Crafted Map and click "Scenario" in the Scenario tree window.  
+1. In the Properties pane for the scenario you will see a list of options. Under Tuning Pack > Mod GUID is the value of the tuning pack we just copied in the first steps.
+1. To change the auto-selected Game Mode, you can change the Win Condition field under Win Condition.
+
+<img width="403" alt="The Tuning Pack and Game Modes that will auto select when selecting your Crafted Map" src="https://github.com/user-attachments/assets/d880ffca-8bda-4e77-aa0d-abb6d97d2039" />
+
 
 
