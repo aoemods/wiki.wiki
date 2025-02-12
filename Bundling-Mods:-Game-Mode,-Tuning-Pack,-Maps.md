@@ -34,6 +34,8 @@ You may be worried that the player won't select the correct Tuning Pack to work 
 
 ## Auto-Selecting the Tuning Pack and Game Mode with the Crafted Map
 
+You may be worried that the player won't select the correct Tuning Pack or Game Mode to work with your intended Crafted Map. There is no need to specify this in your mod's description. We can have it done automatically.
+
 1. Open your attrib/[your tuning pack mod].xml file using Notepad or another IDE program. You will see something that looks like this:
 `<mod guid="352df66ef3c544e982c55273d7a41db6" locdb_path="..\locdb\game_mode_example.locdb" override_instances="True"></mod>`
 1. Copy the value from the guid attribute. Yours will be different from this example.
