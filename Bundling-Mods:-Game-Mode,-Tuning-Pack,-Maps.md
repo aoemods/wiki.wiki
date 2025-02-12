@@ -18,3 +18,19 @@ This example will walk you through bundling a Game Mode with a Tuning Pack. Note
 
 <img width="320" alt="Asset Explorer - Within the attrib directory is your tuning pack contents" src="https://github.com/user-attachments/assets/70e7ba05-f867-4fac-9ad4-8c0156e2e2b7" />
 
+## Auto-Selecting the Tuning Pack with the Game Mode
+
+You may be worried that the player won't select the correct Tuning Pack to work with your intended Game Mode. There is no need to specify this in your mod's description. We can have it done automatically.
+
+1. Open your attrib/[your tuning pack mod].xml file using Notepad or another IDE program. You will see something that looks like this:
+`<mod guid="352df66ef3c544e982c55273d7a41db6" locdb_path="..\locdb\game_mode_example.locdb" override_instances="True">`
+`</mod>`
+1. Copy the value from the guid attribute. Yours will be different from this example.
+1. Open your Game Mode RDO file located at scar/winconditions/[your game mode].rdo in the Asset Explorer.
+1. Locate Win Condition > Setup > TuningModGUID field and paste the copied GUID value.
+1. Save and Build Mod (F7), then test to see if the Tuning Pack switches when you select the Game Mode.
+
+<img width="1106" alt="tuningmod-guid" src="https://github.com/user-attachments/assets/18d51757-c305-4914-b138-060c392a3b71" />
+
+
+
