@@ -14,7 +14,5 @@ Helpful map gen functions made by the community to set you on your way!
 - This is a mini-library of functions used to create terrainType masks (ROIs) for use with AOE4 procedural map generation. It contains several useful image processing functions to streamline your LUA script, including drawing various shapes and manipulating them. This library can be used directly in your LUA script and is fully functional on its own. It is compatible with any map size and works out of the box with the terrain visualizer at https://aoe4.app. Examples are included at the bottom of this gist.
 https://gist.github.com/RedWarpPrism/0d15b7dc70eee0066d32e2a64440e7e8
 
-![Example_Function_Outputs](https://github.com/user-attachments/assets/c1b7924f-8f30-44a6-a118-ce11eb12a3a5)
-![Full_Map_Example](https://github.com/user-attachments/assets/75a6ae93-25a0-411b-bcc1-a1d4a624b853)
-
-
+<img src="https://github.com/user-attachments/assets/88a289b6-b8b8-4ec8-919b-08d98bdc6967" width="300" alt="Example Function Outputs">
+<img src="https://github.com/user-attachments/assets/08226196-44ca-4db3-ae2a-e73f20159fc6" width="300" alt="Full Map Example">
