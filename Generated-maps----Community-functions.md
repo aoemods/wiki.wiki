@@ -8,3 +8,8 @@ Helpful map gen functions made by the community to set you on your way!
 - Draw number of tiles in a ring that are positioned randomly: https://gist.github.com/Drumsin/ee39d17ba2379785f07f44136a430c3d
 - Quadratic Bezier Curve: https://gist.github.com/TypicalPanda97/7ffd0d24b4fa72c68b8c35ecadd3ce35
 - Draw Rectangle from start to end coordinate: https://gist.github.com/fryja/d99a64b0ef139bda7bb83ce38c40fc5b
+
+## Community Libraries
+
+- This is a mini-library of functions used to create terrainType masks (ROIs) for use with AOE4 procedural map generation. It contains several useful image processing functions to streamline your LUA script, including drawing various shapes and manipulating them. This library can be used directly in your LUA script and is fully functional on its own. It is compatible with any map size and works out of the box with the terrain visualizer at https://aoe4.app. Examples are included at the bottom of this gist.
+https://gist.github.com/RedWarpPrism/0d15b7dc70eee0066d32e2a64440e7e8
